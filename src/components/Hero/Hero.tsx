@@ -4,10 +4,10 @@ function Hero() {
   return(
     <section className={styles.hero} id="home">
       <div className={styles.content}>
-        <span className={styles.badge}>
+        {/* <span className={styles.badge}>
           <span className={styles.dot}></span>
           open to opportunities · 2027
-        </span>
+        </span> */}
 
         <h1 className={styles.name}>
           Natacha
